@@ -83,11 +83,19 @@ blogfanout/
     test_fanout.py
 ```
 
-## Run the demo
+## Quick start (one click)
+
+- **Windows**: double-click `start.bat`
+- **Mac / Linux**: `chmod +x start.sh && ./start.sh`
+
+Creates a virtual env, installs deps, generates 3 mock posts, fans out across 4 channels (12 variants total).
+
+## Manual run
 
 ```powershell
-python scripts\seed_posts.py     # write mock blog posts
-python scripts\run_fanout.py     # fan out + write review queue
+python -m pip install -r requirements.txt
+python scripts\seed_posts.py
+python scripts\run_fanout.py
 ```
 
 By default the demo uses a **MockLLM** so it runs offline. Drop your `ANTHROPIC_API_KEY` and `LLM_MODE=live` to hit the real Claude API.

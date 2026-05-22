@@ -1,0 +1,3 @@
+pytest>=8.0
+# anthropic is optional — only needed when running with LLM_MODE=live
+# anthropic>=0.30
